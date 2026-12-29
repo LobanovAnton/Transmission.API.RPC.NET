@@ -1,7 +1,7 @@
 Transmission-API-RPC
 ========================
 
-#### Modern Transmission RPC packet for .net10
+#### Modern Transmission RPC packet for .NET
 #### Support Transmission server >= 4.1.0 (rpc_version_semver 6.0.0) and JSON-RPC 2.0
 #### If your server version is less than 4.1.0 please use original old packet
 [Transmission.API.RPC](https://www.nuget.org/packages/Transmission.API.RPC)

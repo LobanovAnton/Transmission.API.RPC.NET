@@ -14,11 +14,11 @@ dotnet pack Transmission.API.RPC.csproj -c Release
 
 ## Overview
 
-- **Target**: .NET 10, библиотека (OutputType: Library)
-- **Version**: 4.1.7
+- **Target**: .NET, библиотека (OutputType: Library)
+- **Version**: 4.1.8
 - **NuGet ID**: Transmission.API.RPC.NET
 - **License**: MIT
-- **Зависимость**: Microsoft.Extensions.Http 10.0.3
+- **Зависимость**: Microsoft.Extensions.Http 11.0.1
 - **Поддержка сервера**: Transmission 4.1.0+, JSON-RPC 2.0
 
 ## Архитектура

@@ -4,19 +4,23 @@
         <TargetFramework>net11.0</TargetFramework>
         <OutputType>Library</OutputType>
         <PackageIcon>Transmission.png</PackageIcon>
-        <Version>4.1.7</Version>
+        <Version>4.1.8</Version>
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
         <PackageReadmeFile>README.md</PackageReadmeFile>
         <PackageId>Transmission.API.RPC.NET</PackageId>
-        <Title>Transmission API RPC for .NET 10</Title>
+        <Title>Transmission API RPC for .NET</Title>
         <Authors>Beatlegger, Lobanov</Authors>
         <Description>Client for Transmission API</Description>
         <Copyright>Copyright 2026</Copyright>
-        <PackageTags>Transmission RPC NET10</PackageTags>
+        <PackageTags>Transmission RPC .NET</PackageTags>
         <PackageLicenseExpression>MIT</PackageLicenseExpression>
         <RepositoryUrl>https://github.com/LobanovAnton/Transmission.API.RPC.NET</RepositoryUrl>
         <RepositoryType>git</RepositoryType>
         <PackageReleaseNotes>
+            
+4.1.8 
+• Update to .NET 11.0.101
+            
 4.1.7
 • Update Readme.md 
 • This version only contains an updated readme.md file, and it contains a link to a project that shows how to use it. Please download it and use it absolutely free.
@@ -78,7 +82,7 @@ If you don't need cancellation dont pass it or pass CancellationToken.None)
     </ItemGroup>
 
     <ItemGroup>
-      <PackageReference Include="Microsoft.Extensions.Http" Version="10.0.14" />
+      <PackageReference Include="Microsoft.Extensions.Http" Version="11.0.1" />
     </ItemGroup>
 
 </Project>
